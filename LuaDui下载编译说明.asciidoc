@@ -1,0 +1,6 @@
+安装Git，在控制台输入以下命令下载源码
+git clone https://github.com/zentelfong/LuaDui.git
+
+使用Virtual Studio(需要VS2010或以上版本)，打开位于LuaDui/src/LuaDui目录下的LuaDui.sln工程文件
+
+编译运行即可
